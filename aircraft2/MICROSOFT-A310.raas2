@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "schemaVersion": 2,
+    "minAppVersion": "2.0.0",
+    "modelId": "MICROSOFT-A310",
+    "vendor": "iniBuilds",
+    "aircraft": "A310-300",
+    "sims": [
+      "2024"
+    ],
+    "notes": "",
+    "titleMatch": [
+      "(?i)^A310"
+    ],
+    "folderMatch": [
+      "(?i)^a310-300$"
+    ]
+  },
+  "displays": [
+    {
+      "enabled": true,
+      "anchor": "ND_1",
+      "offsetX": "",
+      "offsetY": "",
+      "fontSize": 40,
+      "fontFamily": "VCR_OSD_MONO",
+      "centerOnSpace": true,
+      "categoryFilter": 1,
+      "powerRpn": "",
+      "brightnessRpn": "",
+      "terrainRpn": "",
+      "additionalStyles": ""
+    },
+    {
+      "enabled": true,
+      "anchor": "ND_2",
+      "offsetX": "",
+      "offsetY": "",
+      "fontSize": 40,
+      "fontFamily": "VCR_OSD_MONO",
+      "centerOnSpace": true,
+      "categoryFilter": 1,
+      "powerRpn": "",
+      "brightnessRpn": "",
+      "terrainRpn": "",
+      "additionalStyles": ""
+    },
+    {
+      "enabled": true,
+      "anchor": "PFD_1",
+      "offsetX": "0",
+      "offsetY": "-11%",
+      "fontSize": 21,
+      "fontFamily": "B612-Regular",
+      "centerOnSpace": true,
+      "categoryFilter": 2,
+      "powerRpn": "",
+      "brightnessRpn": "",
+      "terrainRpn": "",
+      "additionalStyles": "textShadow:1px 1px 0 black, -1px 1px 0 black, 1px 0 0 black, -1px 0 0 black, 0 1px 0 black"
+    },
+    {
+      "enabled": true,
+      "anchor": "PFD_2",
+      "offsetX": "0",
+      "offsetY": "-11%",
+      "fontSize": 21,
+      "fontFamily": "B612-Regular",
+      "centerOnSpace": true,
+      "categoryFilter": 2,
+      "powerRpn": "",
+      "brightnessRpn": "",
+      "terrainRpn": "",
+      "additionalStyles": "textShadow:1px 1px 0 black, -1px 1px 0 black, 1px 0 0 black, -1px 0 0 black, 0 1px 0 black"
+    }
+  ],
+  "general.positionShiftM": 35,
+  "rop.autobrakeEngagedRpn": "(L:A310_AUTOBRAKE_LEVEL) 0 >",
+  "rop.autobrakeOffEnabled": true,
+  "rop.dryDecel": 2.8,
+  "rop.enabled": true,
+  "smartLanding.landingFlapsConditionRpn": "(A:FLAPS HANDLE INDEX,number) 3 >=",
+  "smartRunway.approachShortRunwayCautionEnabled": false,
+  "smartRunway.landingDistanceAvailableMaxM": 1900,
+  "smartRunway.landingDistanceAvailableMode": 0,
+  "smartRunway.takeoffFlapsConditionRpn": "(A:FLAPS HANDLE INDEX,number) 1 >= (A:FLAPS HANDLE INDEX,number) 3 <= and",
+  "smartRunway.takeoffShortRunwayLengthM": 1900,
+  "smartRunway.todaCallMaxLengthM": 1900,
+  "smartRunway.todaCallMode": 2
+}

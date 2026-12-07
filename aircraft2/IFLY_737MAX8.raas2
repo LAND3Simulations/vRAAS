@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "schemaVersion": 2,
+    "minAppVersion": "2.0.0",
+    "modelId": "IFLY_737MAX8",
+    "vendor": "iFly",
+    "aircraft": "B737 MAX 8",
+    "sims": [
+      "2024"
+    ],
+    "notes": "",
+    "titleMatch": [
+      "(?i)^iFly 737-MAX8"
+    ]
+  },
+  "displays": [
+    {
+      "enabled": true,
+      "anchor": "PFD_CAPT",
+      "offsetX": "16.4%",
+      "offsetY": "0.4%",
+      "fontSize": 33,
+      "fontFamily": "ARIAL",
+      "centerOnSpace": false,
+      "categoryFilter": 3,
+      "powerRpn": "",
+      "brightnessRpn": "",
+      "terrainRpn": "",
+      "additionalStyles": "backgroundColor:black;padding:0px 8px"
+    },
+    {
+      "enabled": true,
+      "anchor": "PFD_FO",
+      "offsetX": "-17.0%",
+      "offsetY": "0.4%",
+      "fontSize": 33,
+      "fontFamily": "ARIAL",
+      "centerOnSpace": false,
+      "categoryFilter": 3,
+      "powerRpn": "",
+      "brightnessRpn": "",
+      "terrainRpn": "",
+      "additionalStyles": "backgroundColor:black;padding:0px 8px"
+    }
+  ],
+  "general.enabled": true,
+  "general.positionShiftM": 35,
+  "general.raasInhibitRpn": "(L:VC_Runway_Inhibit_SW_VAL) 0 ==",
+  "rop.autobrakeEngagedRpn": "(L:VC_Autobrake_SW_VAL) 10 != (L:VC_GEAR_LIGHT_AUTO_BRAKE_DISARM_LIGHT_VAL) 0 == and",
+  "rop.dryDecel": 3,
+  "rop.enabled": true,
+  "rop.variant": 1,
+  "smartLanding.landingFlapsConditionRpn": "(A:FLAPS HANDLE INDEX,number) 7 >=",
+  "smartRunway.approachShortRunwayCautionEnabled": false,
+  "smartRunway.approachShortRunwayCautionM": 1800,
+  "smartRunway.landingDistanceAvailableMaxM": 1800,
+  "smartRunway.landingDistanceAvailableMode": 0,
+  "smartRunway.takeoffFlapsConditionRpn": "(A:FLAPS HANDLE INDEX,number) 1 >= (A:FLAPS HANDLE INDEX,number) 6 <= and (A:FLAPS HANDLE INDEX,number) 2 != and",
+  "smartRunway.takeoffShortRunwayLengthM": 1800,
+  "smartRunway.todaCallMaxLengthM": 1800,
+  "smartRunway.todaCallMode": 2
+}

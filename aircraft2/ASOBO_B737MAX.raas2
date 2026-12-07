@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "schemaVersion": 2,
+    "minAppVersion": "2.0.0",
+    "modelId": "ASOBO_B737MAX",
+    "vendor": "Asobo",
+    "aircraft": "B737 MAX 8",
+    "sims": [
+      "2024"
+    ],
+    "notes": "",
+    "titleMatch": [
+      "(?i)737"
+    ],
+    "folderMatch": [
+      "(?i)asobo.*737"
+    ]
+  },
+  "displays": [
+    {
+      "enabled": true,
+      "anchor": "wt-737-max-pfd:1",
+      "offsetX": "16.6%",
+      "offsetY": "2.1%",
+      "fontSize": 55,
+      "fontFamily": "ARIAL",
+      "centerOnSpace": false,
+      "categoryFilter": 3,
+      "powerRpn": "",
+      "brightnessRpn": "",
+      "terrainRpn": "",
+      "additionalStyles": "backgroundColor:black"
+    }
+  ],
+  "general.positionShiftM": 35,
+  "general.systemPowerRpn": "(L:WTB38M_PFD_1_State) 0 >",
+  "smartLanding.landingFlapsConditionRpn": "(A:FLAPS HANDLE INDEX,number) 7 >=",
+  "smartRunway.approachShortRunwayCautionM": 1800,
+  "smartRunway.landingDistanceAvailableMaxM": 1800,
+  "smartRunway.landingDistanceAvailableMode": 0,
+  "smartRunway.takeoffFlapsConditionRpn": "(A:FLAPS HANDLE INDEX,number) 1 >= (A:FLAPS HANDLE INDEX,number) 6 <= and (A:FLAPS HANDLE INDEX,number) 2 != and",
+  "smartRunway.takeoffShortRunwayLengthM": 1800,
+  "smartRunway.todaCallMaxLengthM": 1800,
+  "smartRunway.todaCallMode": 2
+}

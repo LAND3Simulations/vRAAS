@@ -5,10 +5,28 @@
   "minAppVersion": "2.0.0",
   "profiles": [
     {
+      "modelId": "Aerosoft_A330",
+      "profileVersion": "3a1b105addf5",
+      "hash": "3a1b105addf510ce75180b084f161111410961968f4fad6dde44c03ae910e2b4",
+      "path": "Aerosoft_A330.raas2"
+    },
+    {
       "modelId": "Aerosoft_A346",
       "profileVersion": "077ca9f071c9",
       "hash": "077ca9f071c9352df592395b546ce801b44aec42ecedd1a50dedd0ecd0e0c3c1",
       "path": "Aerosoft_A346.raas2"
+    },
+    {
+      "modelId": "ASOBO_B737MAX",
+      "profileVersion": "2e8497762eb5",
+      "hash": "2e8497762eb5616d47be740253aef8608ee3fa3a172ef6de4aef13808de874a5",
+      "path": "ASOBO_B737MAX.raas2"
+    },
+    {
+      "modelId": "ASOBO_B747_8",
+      "profileVersion": "e0279e6cecd4",
+      "hash": "e0279e6cecd4bdaf3f3ba68d441e9640aa2a9bbb83e502c886f87ec66cd762e4",
+      "path": "ASOBO_B747_8.raas2"
     },
     {
       "modelId": "BlueBird_757",
@@ -59,6 +77,12 @@
       "path": "FSS_EJETS.raas2"
     },
     {
+      "modelId": "IFLY_737MAX8",
+      "profileVersion": "a0f960db05ec",
+      "hash": "a0f960db05ec4b522c3a49879c46f6715fcd58073ca5bad9364b5bd8bfaa1b14",
+      "path": "IFLY_737MAX8.raas2"
+    },
+    {
       "modelId": "INI_A340",
       "profileVersion": "ffac5c4e6327",
       "hash": "ffac5c4e632726e3a762f2b063c777d99c6132c33d65212acd468e8f112a6746",
@@ -75,6 +99,18 @@
       "profileVersion": "35ad75d0579d",
       "hash": "35ad75d0579ddb894908264949dbe2552338ab2f0997e5d9bcf982334db838d4",
       "path": "JustFlight_Fokker.raas2"
+    },
+    {
+      "modelId": "LSH_MADDOGX",
+      "profileVersion": "61cbd2e7ff68",
+      "hash": "61cbd2e7ff6898f55c3a82f4a2910c749deac62fa56009df9ae6559dace4656e",
+      "path": "LSH_MADDOGX.raas2"
+    },
+    {
+      "modelId": "MICROSOFT-A310",
+      "profileVersion": "d94a226afd7c",
+      "hash": "d94a226afd7c921a2ab54f0b3758557d38f779c2cae609481580c0f95701b86f",
+      "path": "MICROSOFT-A310.raas2"
     },
     {
       "modelId": "MICROSOFT-A320NEO",
@@ -121,9 +157,33 @@
   ],
   "matchTable": [
     {
+      "modelId": "Aerosoft_A330",
+      "titleMatch": [
+        "(?i)^Aerosoft A330"
+      ]
+    },
+    {
       "modelId": "Aerosoft_A346",
       "titleMatch": [
         "(?i)^ToLiss A346"
+      ]
+    },
+    {
+      "modelId": "ASOBO_B737MAX",
+      "titleMatch": [
+        "(?i)737"
+      ],
+      "folderMatch": [
+        "(?i)asobo.*737"
+      ]
+    },
+    {
+      "modelId": "ASOBO_B747_8",
+      "titleMatch": [
+        "(?i)747"
+      ],
+      "folderMatch": [
+        "(?i)^asobo_b747_8"
       ]
     },
     {
@@ -182,6 +242,12 @@
       ]
     },
     {
+      "modelId": "IFLY_737MAX8",
+      "titleMatch": [
+        "(?i)^iFly 737-MAX8"
+      ]
+    },
+    {
       "modelId": "INI_A340",
       "titleMatch": [
         "(?i)^A340"
@@ -206,6 +272,21 @@
       ],
       "folderMatch": [
         "(?i).*just flight fokker.*"
+      ]
+    },
+    {
+      "modelId": "LSH_MADDOGX",
+      "titleMatch": [
+        "(?i)Maddog X"
+      ]
+    },
+    {
+      "modelId": "MICROSOFT-A310",
+      "titleMatch": [
+        "(?i)^A310"
+      ],
+      "folderMatch": [
+        "(?i)^a310-300$"
       ]
     },
     {

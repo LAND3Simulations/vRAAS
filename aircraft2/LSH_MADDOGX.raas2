@@ -1,0 +1,56 @@
+{
+  "meta": {
+    "schemaVersion": 2,
+    "minAppVersion": "2.0.0",
+    "modelId": "LSH_MADDOGX",
+    "vendor": "Leonardo",
+    "aircraft": "MD-82/83/88",
+    "sims": [
+      "2024"
+    ],
+    "notes": "",
+    "titleMatch": [
+      "(?i)Maddog X"
+    ]
+  },
+  "displays": [
+    {
+      "enabled": true,
+      "anchor": "SCREEN5",
+      "offsetX": "",
+      "offsetY": "-5%",
+      "fontSize": 37,
+      "fontFamily": "VCR_OSD_MONO",
+      "centerOnSpace": true,
+      "categoryFilter": 3,
+      "powerRpn": "",
+      "brightnessRpn": "(L:CM1_efisctrl_knob3) 75 / 100 *",
+      "terrainRpn": "",
+      "additionalStyles": ""
+    },
+    {
+      "enabled": true,
+      "anchor": "SCREEN6",
+      "offsetX": "",
+      "offsetY": "-5%",
+      "fontSize": 37,
+      "fontFamily": "VCR_OSD_MONO",
+      "centerOnSpace": true,
+      "categoryFilter": 3,
+      "powerRpn": "",
+      "brightnessRpn": "(L:CM2_efisctrl_knob3) 75 / 100 *",
+      "terrainRpn": "",
+      "additionalStyles": ""
+    }
+  ],
+  "general.positionShiftM": 20,
+  "smartLanding.approachSpeedRpn": "(L:md_ipc_at_spd)",
+  "smartLanding.landingFlapsConditionRpn": "(L:esdp_land_adv1) 0 >",
+  "smartRunway.approachShortRunwayCautionM": 1800,
+  "smartRunway.landingDistanceAvailableMaxM": 1800,
+  "smartRunway.landingDistanceAvailableMode": 0,
+  "smartRunway.takeoffFlapsConditionRpn": "(L:esdp_to_adv1) 0 >",
+  "smartRunway.takeoffShortRunwayLengthM": 1800,
+  "smartRunway.todaCallMaxLengthM": 1800,
+  "smartRunway.todaCallMode": 2
+}
