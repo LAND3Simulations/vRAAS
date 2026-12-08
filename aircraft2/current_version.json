@@ -107,6 +107,12 @@
       "path": "INI_A350.raas2"
     },
     {
+      "modelId": "INI_A380",
+      "profileVersion": "6e3fae59a11c",
+      "hash": "6e3fae59a11c9389b22e4ec8a4910867e36e35e8e324196bfd001031843101c8",
+      "path": "INI_A380.raas2"
+    },
+    {
       "modelId": "JF_RJ",
       "profileVersion": "2c959fe6d2f7",
       "hash": "2c959fe6d2f76beff3c43f4659e607092ae75c1b941f586b2a8a4c552a3e218d",
@@ -311,6 +317,15 @@
       ],
       "folderMatch": [
         "(?i).*a350.*"
+      ]
+    },
+    {
+      "modelId": "INI_A380",
+      "titleMatch": [
+        "(?i)^A380"
+      ],
+      "folderMatch": [
+        "(?i)^inibuilds-a380"
       ]
     },
     {
