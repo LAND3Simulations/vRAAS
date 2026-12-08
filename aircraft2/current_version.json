@@ -114,20 +114,26 @@
     },
     {
       "modelId": "MICROSOFT-A320NEO",
-      "profileVersion": "0911b7b12244",
-      "hash": "0911b7b12244ad6970169d1cc2cea216640a50b0479eec6f00d35cf5b8aa5299",
+      "profileVersion": "ba6628cf5be0",
+      "hash": "ba6628cf5be033dbdeb70350f2996134f7ef6014ab2d88ec2a8ab35c53fa45c9",
       "path": "MICROSOFT-A320NEO.raas2"
     },
     {
+      "modelId": "MICROSOFT-A321",
+      "profileVersion": "0f7e896551f0",
+      "hash": "0f7e896551f0af48422a9cc6df4d5b6a2b927d6df2237ad20d5c5e6581caf2ec",
+      "path": "MICROSOFT-A321.raas2"
+    },
+    {
       "modelId": "MICROSOFT-A330",
-      "profileVersion": "c2a5a88673f6",
-      "hash": "c2a5a88673f61d6f9c4db402257d383ed468e29d710da91e902cf40081f29de7",
+      "profileVersion": "03d2140e00e1",
+      "hash": "03d2140e00e1b660ed86dff5212c43ca25f72487276fe9fb4e4260d6b695c60d",
       "path": "MICROSOFT-A330.raas2"
     },
     {
       "modelId": "MICROSOFT-BELUGAXL",
-      "profileVersion": "6f789aa93ba3",
-      "hash": "6f789aa93ba39fd31ea49dc9928e9622cd3d0bedd991dfa1107a383c71b4593b",
+      "profileVersion": "31e67570d936",
+      "hash": "31e67570d9363acdc0087e2add73fbfe15ad3f6594a10e0967fd022eb6b7a5b9",
       "path": "MICROSOFT-BELUGAXL.raas2"
     },
     {
@@ -296,6 +302,15 @@
       ],
       "folderMatch": [
         "(?i)^microsoft-a320neo$"
+      ]
+    },
+    {
+      "modelId": "MICROSOFT-A321",
+      "titleMatch": [
+        "(?i)A321"
+      ],
+      "folderMatch": [
+        "(?i)^microsoft-a321"
       ]
     },
     {

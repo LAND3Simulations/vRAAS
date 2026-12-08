@@ -80,7 +80,7 @@
   ],
   "general.positionShiftM": 40,
   "general.raasInhibitRpn": "(L:INI_GPWS_TERR_STATE) 0 ==",
-  "general.systemPowerRpn": "(L:INI_FO_ND_VALID) 0 ==",
+  "general.systemPowerRpn": "(L:INI_AC_BUS1_DC_BUS1_POWERED) 0 >",
   "rop.autobrakeEngagedRpn": "(L:INI_AUTOBRAKE_LEVEL) 0 >",
   "rop.autobrakeOffEnabled": true,
   "rop.dryDecel": 2.4,
