@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "schemaVersion": 2,
+    "minAppVersion": "2.0.0",
+    "modelId": "AEROSOFT_CRJ",
+    "vendor": "Aerosoft",
+    "aircraft": "CRJ 550/700/900/1000",
+    "sims": [
+      "2024"
+    ],
+    "notes": "",
+    "titleMatch": [
+      "(?i)^CRJ"
+    ],
+    "folderMatch": [
+      "(?i)^aerosoft_crj"
+    ]
+  },
+  "displays": [
+    {
+      "enabled": true,
+      "anchor": "MFDC",
+      "offsetX": "0%",
+      "offsetY": "-9.6%",
+      "fontSize": 44,
+      "fontFamily": "VCR_OSD_MONO",
+      "centerOnSpace": true,
+      "categoryFilter": 3,
+      "powerRpn": "",
+      "brightnessRpn": "(L:ASCRJ_LSP_DSPL) 4 *",
+      "terrainRpn": "",
+      "additionalStyles": ""
+    },
+    {
+      "enabled": true,
+      "anchor": "MFDF",
+      "offsetX": "0%",
+      "offsetY": "-9.6%",
+      "fontSize": 44,
+      "fontFamily": "VCR_OSD_MONO",
+      "centerOnSpace": true,
+      "categoryFilter": 3,
+      "powerRpn": "",
+      "brightnessRpn": "(L:ASCRJ_RSP_DSPL) 4 *",
+      "terrainRpn": "",
+      "additionalStyles": ""
+    }
+  ],
+  "general.flapsInhibitRpn": "(L:ASCRJ_GPWS_FLAP_OVRD) 0 >",
+  "general.positionShiftM": 20,
+  "general.raasInhibitRpn": "(L:ASCRJ_GPWS_TERR_OFF) 0 >",
+  "general.systemPowerRpn": "(L:ASCRT_IFE_POWER) 0 >",
+  "smartLanding.approachSpeedRpn": "(L:ASCRJ_STATE_VAPPR) 3 +",
+  "smartLanding.landingFlapsConditionRpn": "(A:FLAPS HANDLE INDEX,number) 5 >=",
+  "smartRunway.approachShortRunwayCautionM": 1200,
+  "smartRunway.landingDistanceAvailableMaxM": 1200,
+  "smartRunway.landingDistanceAvailableMode": 0,
+  "smartRunway.takeoffFlapsConditionRpn": "(A:FLAPS HANDLE INDEX,number) 2 >= (A:FLAPS HANDLE INDEX,number) 3 <= and",
+  "smartRunway.takeoffShortRunwayLengthM": 1200,
+  "smartRunway.todaCallMaxLengthM": 1200,
+  "smartRunway.todaCallMode": 2
+}

@@ -17,6 +17,12 @@
       "path": "Aerosoft_A346.raas2"
     },
     {
+      "modelId": "AEROSOFT_CRJ",
+      "profileVersion": "203ade389b02",
+      "hash": "203ade389b0225c574a06689483924dddef81e7e5cd69e79461110066254c047",
+      "path": "AEROSOFT_CRJ.raas2"
+    },
+    {
       "modelId": "ASOBO_B737MAX",
       "profileVersion": "2e8497762eb5",
       "hash": "2e8497762eb5616d47be740253aef8608ee3fa3a172ef6de4aef13808de874a5",
@@ -178,6 +184,15 @@
       "modelId": "Aerosoft_A346",
       "titleMatch": [
         "(?i)^ToLiss A346"
+      ]
+    },
+    {
+      "modelId": "AEROSOFT_CRJ",
+      "titleMatch": [
+        "(?i)^CRJ"
+      ],
+      "folderMatch": [
+        "(?i)^aerosoft_crj"
       ]
     },
     {
