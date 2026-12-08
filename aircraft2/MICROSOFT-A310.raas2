@@ -28,7 +28,7 @@
       "categoryFilter": 1,
       "powerRpn": "",
       "brightnessRpn": "",
-      "terrainRpn": "",
+      "terrainRpn": "(L:A310_TERR_ON_CAPT) 0 >",
       "additionalStyles": ""
     },
     {
@@ -42,7 +42,7 @@
       "categoryFilter": 1,
       "powerRpn": "",
       "brightnessRpn": "",
-      "terrainRpn": "",
+      "terrainRpn": "(L:A310_TERR_ON_FO) 0 >",
       "additionalStyles": ""
     },
     {
