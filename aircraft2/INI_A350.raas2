@@ -47,7 +47,9 @@
     }
   ],
   "general.raasInhibitRpn": "(L:INI_SURV_ROW_ROP) 0 ==",
+  "smartLanding.landingFlapsConditionRpn": "(A:FLAPS HANDLE INDEX,number) 3 >=",
   "smartRunway.approachShortRunwayCautionEnabled": false,
   "smartRunway.landingDistanceAvailableMode": 0,
+  "smartRunway.takeoffFlapsConditionRpn": "(A:FLAPS HANDLE INDEX,number) 1 >= (A:FLAPS HANDLE INDEX,number) 3 <= and",
   "smartRunway.todaCallMode": 2
 }
