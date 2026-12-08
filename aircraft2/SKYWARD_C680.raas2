@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "schemaVersion": 2,
+    "minAppVersion": "2.0.0",
+    "modelId": "SKYWARD_C680",
+    "vendor": "Skyward Simulations",
+    "aircraft": "Citation Sovereign+ (C680)",
+    "sims": [
+      "2024"
+    ],
+    "notes": "",
+    "titleMatch": [
+      "(?i)^Cessna C680"
+    ],
+    "folderMatch": [
+      "(?i)c680"
+    ]
+  },
+  "displays": [
+    {
+      "enabled": true,
+      "anchor": "wtg3000-pfd:1",
+      "offsetX": "",
+      "offsetY": "-30%",
+      "fontSize": 35,
+      "fontFamily": "DejaVuSans-SemiBold",
+      "centerOnSpace": false,
+      "categoryFilter": 3,
+      "powerRpn": "",
+      "brightnessRpn": "",
+      "terrainRpn": "",
+      "additionalStyles": ""
+    },
+    {
+      "enabled": true,
+      "anchor": "wtg3000-pfd:2",
+      "offsetX": "",
+      "offsetY": "-30%",
+      "fontSize": 35,
+      "fontFamily": "DejaVuSans-SemiBold",
+      "centerOnSpace": false,
+      "categoryFilter": 3,
+      "powerRpn": "",
+      "brightnessRpn": "",
+      "terrainRpn": "",
+      "additionalStyles": ""
+    }
+  ],
+  "general.positionShiftM": 15,
+  "general.systemPowerRpn": "(L:SW_SOV_ELEC_AVN_1) 0 >",
+  "smartLanding.landingFlapsConditionRpn": "(A:FLAPS HANDLE INDEX,number) 3 >=",
+  "smartRunway.approachShortRunwayCautionM": 1200,
+  "smartRunway.landingDistanceAvailableMaxM": 1200,
+  "smartRunway.landingDistanceAvailableMode": 0,
+  "smartRunway.takeoffFlapsConditionRpn": "(A:FLAPS HANDLE INDEX,number) 1 >= (A:FLAPS HANDLE INDEX,number) 2 <= and",
+  "smartRunway.takeoffShortRunwayLengthM": 1200,
+  "smartRunway.todaCallMaxLengthM": 1200,
+  "smartRunway.todaCallMode": 2
+}

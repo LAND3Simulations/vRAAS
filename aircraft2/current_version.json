@@ -167,6 +167,12 @@
       "path": "PROSIM-B738.raas2"
     },
     {
+      "modelId": "SKYWARD_C680",
+      "profileVersion": "05746be0976c",
+      "hash": "05746be0976c75d9ecb3f59684b3a64733059ccfffc3cb525f930aacc4828400",
+      "path": "SKYWARD_C680.raas2"
+    },
+    {
       "modelId": "TFDI_MD-11",
       "profileVersion": "193ba2619e68",
       "hash": "193ba2619e68c8e0db7a0e23ecedf0e424469f75c48390372f09dbccf8af8844",
@@ -383,6 +389,15 @@
       "modelId": "PROSIM-B738",
       "titleMatch": [
         "(?i)^PROSIM-B738.*"
+      ]
+    },
+    {
+      "modelId": "SKYWARD_C680",
+      "titleMatch": [
+        "(?i)^Cessna C680"
+      ],
+      "folderMatch": [
+        "(?i)c680"
       ]
     },
     {
