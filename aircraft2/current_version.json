@@ -24,14 +24,14 @@
     },
     {
       "modelId": "ASOBO_B737MAX",
-      "profileVersion": "2e8497762eb5",
-      "hash": "2e8497762eb5616d47be740253aef8608ee3fa3a172ef6de4aef13808de874a5",
+      "profileVersion": "2a141b9559e2",
+      "hash": "2a141b9559e2c39c0e4fd0daf3c0b2843a176d22c70cd65464781b6602e66aa8",
       "path": "ASOBO_B737MAX.raas2"
     },
     {
       "modelId": "ASOBO_B747_8",
-      "profileVersion": "e0279e6cecd4",
-      "hash": "e0279e6cecd4bdaf3f3ba68d441e9640aa2a9bbb83e502c886f87ec66cd762e4",
+      "profileVersion": "2de0027b3e1a",
+      "hash": "2de0027b3e1a2ece8b3d84fb7f73975555150628e47cd0d4b1dcdd4a57c841ad",
       "path": "ASOBO_B747_8.raas2"
     },
     {
@@ -78,8 +78,8 @@
     },
     {
       "modelId": "FSS_EJETS",
-      "profileVersion": "dca8691a6849",
-      "hash": "dca8691a684944d888fd27b5ad4da7d9638a33ea2e29c22e2dca4ebd7d0d40d6",
+      "profileVersion": "aece10e4fafb",
+      "hash": "aece10e4fafb32c65654235e22b3149c7bd9767a9d4909494adb34d0d57a6835",
       "path": "FSS_EJETS.raas2"
     },
     {
@@ -96,15 +96,21 @@
     },
     {
       "modelId": "INI_A340",
-      "profileVersion": "ffac5c4e6327",
-      "hash": "ffac5c4e632726e3a762f2b063c777d99c6132c33d65212acd468e8f112a6746",
+      "profileVersion": "fb90ae9ae120",
+      "hash": "fb90ae9ae1207a8be1aa2d148583ce891d4e19477fd8be41ffd57752a7e5ac6d",
       "path": "INI_A340.raas2"
     },
     {
       "modelId": "INI_A350",
-      "profileVersion": "a1684b6911d0",
-      "hash": "a1684b6911d03e1e08d69ab2c958e4633c5759da1891f9e990baa55af0de02ef",
+      "profileVersion": "7b77465ac8c5",
+      "hash": "7b77465ac8c5a85e73d6d510e60da738f830d87732aaa0aef57f38190f930f39",
       "path": "INI_A350.raas2"
+    },
+    {
+      "modelId": "JF_RJ",
+      "profileVersion": "2c959fe6d2f7",
+      "hash": "2c959fe6d2f76beff3c43f4659e607092ae75c1b941f586b2a8a4c552a3e218d",
+      "path": "JF_RJ.raas2"
     },
     {
       "modelId": "JustFlight_Fokker",
@@ -120,8 +126,8 @@
     },
     {
       "modelId": "MICROSOFT-A310",
-      "profileVersion": "d727e04674dc",
-      "hash": "d727e04674dc050e0110b7d515242319d71708bdb3a3f399f0c85a2c5c5d0fda",
+      "profileVersion": "548b2473ea77",
+      "hash": "548b2473ea7775e45f7156883859d24723a280c786591887b79432a8cd82576a",
       "path": "MICROSOFT-A310.raas2"
     },
     {
@@ -305,6 +311,15 @@
       ],
       "folderMatch": [
         "(?i).*a350.*"
+      ]
+    },
+    {
+      "modelId": "JF_RJ",
+      "titleMatch": [
+        "(?i)^Just Flight RJ"
+      ],
+      "folderMatch": [
+        "(?i)^jf_rj"
       ]
     },
     {

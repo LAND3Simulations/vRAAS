@@ -3,7 +3,7 @@
     "schemaVersion": 2,
     "minAppVersion": "2.0.0",
     "modelId": "MICROSOFT-A310",
-    "vendor": "iniBuilds",
+    "vendor": "Microsoft (Default)",
     "aircraft": "A310-300",
     "sims": [
       "2024"

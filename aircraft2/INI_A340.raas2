@@ -3,7 +3,7 @@
     "schemaVersion": 2,
     "minAppVersion": "2.0.0",
     "modelId": "INI_A340",
-    "vendor": "IniBuilds",
+    "vendor": "iniBuilds",
     "aircraft": "A340",
     "sims": [
       "2024"

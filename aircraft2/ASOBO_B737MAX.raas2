@@ -3,7 +3,7 @@
     "schemaVersion": 2,
     "minAppVersion": "2.0.0",
     "modelId": "ASOBO_B737MAX",
-    "vendor": "Asobo",
+    "vendor": "Microsoft (Default)",
     "aircraft": "B737 MAX 8",
     "sims": [
       "2024"

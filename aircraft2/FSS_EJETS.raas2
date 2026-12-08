@@ -3,7 +3,7 @@
     "schemaVersion": 2,
     "minAppVersion": "2.0.0",
     "modelId": "FSS_EJETS",
-    "vendor": "FlightSimStudio FSS",
+    "vendor": "FSS",
     "aircraft": "E-Jets",
     "sims": [
       "2024"
