@@ -77,6 +77,12 @@
       "path": "FSS_EJETS.raas2"
     },
     {
+      "modelId": "HEADWIND_A330NEO",
+      "profileVersion": "667cc13e954d",
+      "hash": "667cc13e954d80c9881d386aa71f5456ac5b7d6750bc5d95a65e50017c0e2920",
+      "path": "HEADWIND_A330NEO.raas2"
+    },
+    {
       "modelId": "IFLY_737MAX8",
       "profileVersion": "ea03977426c0",
       "hash": "ea03977426c0eaed78c7e4e0c0d5a75d1c004afe2050780c07f203b4cdb3de1b",
@@ -245,6 +251,15 @@
       "modelId": "FSS_EJETS",
       "titleMatch": [
         "(?i)^FSS Embraer.*"
+      ]
+    },
+    {
+      "modelId": "HEADWIND_A330NEO",
+      "titleMatch": [
+        "(?i)^Airbus A330-900neo"
+      ],
+      "folderMatch": [
+        "(?i)headwind"
       ]
     },
     {
